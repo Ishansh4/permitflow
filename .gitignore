@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+server/dist/
+web/dist/
+
+# local database files
+*.db
+*.db-shm
+*.db-wal
+
+# logs & env
+*.log
+.env
+.env.local
+
+# editor / OS
+.DS_Store
+.vscode/
+.idea/
