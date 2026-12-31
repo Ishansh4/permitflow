@@ -4,6 +4,8 @@ A small **permit-to-work** approval system. A requester files a work permit, it
 moves through a **supervisor → safety-officer** approval chain, and every step is
 recorded in an immutable audit trail.
 
+![PermitFlow dashboard — permits across the approval lifecycle](docs/dashboard.jpg)
+
 It's a compact but realistic example of the kind of workflow you find in
 enterprise line-of-business apps: a clear domain model, a state machine with
 role-based rules, validation, and a history you can't tamper with — built with a
@@ -26,6 +28,8 @@ typed front end and back end and a test suite.
 - **Audit trail** — who did what, when, with the before/after status and any
   comment. The status and its history are written in one transaction, so they
   can never drift apart.
+
+![A permit after full approval, with its audit trail](docs/permit-detail.jpg)
 
 ## The workflow
 
